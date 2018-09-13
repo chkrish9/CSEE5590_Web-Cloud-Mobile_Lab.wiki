@@ -148,7 +148,7 @@ In the home.js, we are doing the following operation.
 
 * When the user clicks on logout, we are clearing the local storage key **loggedInUser**.
 
-**2. Home Page**
+**2. Products Page**
 
 ![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/3.Products_Html_code.PNG "Products code Html")
 
@@ -158,8 +158,62 @@ In the home.js, we are doing the following operation.
 
 * On loading of the products page we are getting the selected category name from local storage and then, getting all products of that category by using the function **"getProductsByCatName(itemCat)"**. 
 
-* When user select the product then we are storing the selected product in local storage with key **selectedProduct** and then naviagting user to item.html page.
+* When the user selects the product then we are storing the selected product in local storage with key **selectedProduct** and then navigating the user to the item.html page.
 
+**3. Item Page**
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/5.Item_Html_Code.PNG "Item code Html")
+
+* In Item Page, the container is divided into 2 equal columns (**col-sm-6 and col-sm-6**). In one column we are displaying the image of the selected product and other we are displaying the product name, price, and description. In addition to that, we create a Buy button with a bootstrap class **"btn-success"**. 
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/6.Item_Js_Code.PNG "Item code Js")
+
+* On Page load, we are getting the selected product from local storage and pass the value into **"getItemDetails(item)"** method to get the details of the product.
+* When the user clicks on the buy button, we are navigating to the transaction.html page. 
+
+**4. Transaction Page**
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/7.Transaction_Html_Code.PNG "Transaction code Html")
+
+* In Transaction page, we created two bootstrap panels. One to display order details and other for Payment options.
+
+* The User can check the details of the order and pay amount via cash on delivery or Paypal.
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/8.Transaction_Js_Code.PNG "Transaction code Js")
+
+* On Page load, we are getting the product details from local storage and pass the value to the **"FillOrderDetails(selectedItem)"** function. 
+
+* Once the user clicks on pay button, we are creating the order number and navigate to the order page.
+
+**5. Order Page**
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/9.Order_Html_Code.PNG "Order code Html")
+
+* In the order page, we are creating the bootstrap panel with all order details.
+
+* We are displaying the order id in the panel header and other details in panel body.
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/10.Order_Js_Code.PNG "Order code Js")
+
+* On Page load, we get the logged in user from the local storage and pass the user to **"loadOrders(user)"** function to get all order details.
+
+* On we got the order details we are creating the panel with them.
+
+**4. Profile Page**
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/11.Profile_Html_Code.PNG "Profile code Html")
+
+* In the Profile page, we are displaying the logged in user details. 
+
+* He can able change his name, email, phone number, and password.
+
+* We added save button in the end.
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/12.Profile_Js_Code.PNG "Profile code Js")
+
+* On Page load, we are getting the user data from load storage and pass user to **"loadUser(user)"** function.
+
+* This function will populate the user details.
 
 
  
