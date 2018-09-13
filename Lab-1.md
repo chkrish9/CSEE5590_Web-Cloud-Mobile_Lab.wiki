@@ -230,6 +230,8 @@ In the home.js, we are doing the following operation.
 * This function will populate the user details.
 
 
- 
+ ***
+
+<h2 align="center">Thank you</h2>
 
   
