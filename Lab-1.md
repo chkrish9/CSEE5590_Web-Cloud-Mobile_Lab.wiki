@@ -126,13 +126,39 @@ https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/tree/master/Lab_1
 
 * We have two menus one for web and other for mobile. If you observe the mobile home don't have a search bar on the top only the menu will display in the collapsed form. We used **"hidden-sm hidden-xs"** bootstrap classes to hide menu in mobile and table.**"hidden-md hidden-lg"** bootstrap classes to hide menu in desktop and TV.
  
-* After the menu, we used a bootstrap image carousel. We used three images in the carousel.
+* After the menu, we used a **bootstrap image carousel**. We used three images in the carousel.
 
-* After that, we used the bootstrap panel and thumbnail to display today's deals.
+* After that, we used the **bootstrap panel and thumbnail** to display today's deals.
 
 * After today's deal panel, we kept footer where we are displaying the social websites and address.
 
 ![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/2.Home_Js_Code.PNG "Home page Js")
+
+In the home.js, we are doing the following operation.
+
+* Loading the Initial data by using **loadInitialData()** function.
+
+* Checking whether the user logged in or not by using **if(localStorage.getItem("loggedInUser") !== null)**.
+
+* When user logging in, we are checking the user exists or not. If the user exists then we are storing the user in the local storage with key name **loggedInUser** else we are throwing an error.
+
+* When user registering, we are check all details or not and password matches or not.
+
+* When the user clicks on any product category like Phones, Mobile etc., we are storing the selected category in local storage with key **selectedCatName** and navigating the page to products page.
+
+* When the user clicks on logout, we are clearing the local storage key **loggedInUser**.
+
+**2. Home Page**
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/3.Products_Html_code.PNG "Products code Html")
+
+* In the products page, we divide the container into 2 columns (**col-sm-2 and col-sm-10**). One for displaying the price range and sorting dropdown and other to display products of the selected category.
+
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/4.Product_Js_Code.PNG "Products code Js")
+
+* On loading of the products page we are getting the selected category name from local storage and then, getting all products of that category by using the function **"getProductsByCatName(itemCat)"**. 
+
+* When user select the product then we are storing the selected product in local storage with key **selectedProduct** and then naviagting user to item.html page.
 
 
 
