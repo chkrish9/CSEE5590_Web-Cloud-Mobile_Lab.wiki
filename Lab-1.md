@@ -30,7 +30,7 @@ https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/tree/master/Lab_1
 
 **1. Homepage before login** 
 
-![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/web_pages/1.home_page_without_login.PNG" Home page before login")
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/web_pages/1.home_page_without_login.PNG "Home page before login")
 
 **2. Login Page** 
 
