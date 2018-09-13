@@ -58,7 +58,7 @@ https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/tree/master/Lab_1
 
 **8. Item page** 
 
-![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/web_pages/8.selected_item_page.PNG" Item page")
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/web_pages/8.selected_item_page.PNG "Item page")
 
 **9. Transaction page** 
 
