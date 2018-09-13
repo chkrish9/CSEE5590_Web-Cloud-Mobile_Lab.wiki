@@ -124,13 +124,13 @@ https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/tree/master/Lab_1
 
 ![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/1.Home_Html_Code.PNG "Home page Html")
 
-⋅⋅* We have two menus one for web and other for mobile. If you observe the mobile home don't have a search bar on the top only the menu will display in the collapsed form. We used **"hidden-sm hidden-xs"** bootstrap classes to hide menu in mobile and table.**"hidden-md hidden-lg"** bootstrap classes to hide menu in desktop and TV.
+* We have two menus one for web and other for mobile. If you observe the mobile home don't have a search bar on the top only the menu will display in the collapsed form. We used **"hidden-sm hidden-xs"** bootstrap classes to hide menu in mobile and table.**"hidden-md hidden-lg"** bootstrap classes to hide menu in desktop and TV.
  
-⋅⋅* After the menu, we used a bootstrap image carousel. We used three images in the carousel.
+* After the menu, we used a bootstrap image carousel. We used three images in the carousel.
 
-⋅⋅* After that, we used the bootstrap panel and thumbnail to display today's deals.
+* After that, we used the bootstrap panel and thumbnail to display today's deals.
 
-⋅⋅* After today's deal panel, we kept footer where we are displaying the social websites and address.
+* After today's deal panel, we kept footer where we are displaying the social websites and address.
 
 ![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/2.Home_Js_Code.PNG "Home page Js")
 
