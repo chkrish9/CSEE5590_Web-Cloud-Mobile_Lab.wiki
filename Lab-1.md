@@ -14,8 +14,22 @@ To design a responsive online shopping website using bootstrap, jQuery and JavaS
 
 ## Approach : 
 
-For online shopping website, we need so much data like images, product names, product description, and product cost. For this, we collect some data from Amazon (data like images, product details etc.,). After that, we need to store this information. we used local storage on client side and load that data when home page load. We used same local storage while registration and selected items etc., We used bootstrap for responsive web design.
+For online shopping website, we need so much data like images, product names, product description, and product cost. For this, we collect some data from Amazon (data like images, product details etc.,). After that, we need to store this information. we used local storage on the client side and load that data when home page load. We used same local storage while registration and selected items etc., We used bootstrap for responsive web design.
 
+## Modules List : 
+
+1. Home Page. 
+
+2. Products page. 
+
+3. Item Page.
+
+4. Transaction page.
+
+5. Orders page.
+
+6. Profile page. 
+ 
 ## Demo : 
 
 https://youtu.be/o5hTRqpOop8
