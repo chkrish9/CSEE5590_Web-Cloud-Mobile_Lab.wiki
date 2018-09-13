@@ -199,7 +199,7 @@ In the home.js, we are doing the following operation.
 
 * On we got the order details we are creating the panel with them.
 
-**4. Profile Page**
+**6. Profile Page**
 
 ![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_1/documentation/code/11.Profile_Html_Code.PNG "Profile code Html")
 
