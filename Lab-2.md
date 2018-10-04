@@ -2,7 +2,7 @@
 # Task 1: Design Tic Tac Toe game using angularjs.
 # Task 2: Design Youtube search using angularjs.
 
-** Name:** Murali Krishna Sai Chukka.
+**Name:** Murali Krishna Sai Chukka.
 
 **Class Id:** 05
 
