@@ -11,10 +11,12 @@
 **Partner Class Id :** 23
 
 ## Objective :  
-## Task -1 :
+
+## Task -1 : (Murali krishna sai Chukka)
 
 To design Tic Tac Toe game using angularjs.
-## Task -2 :
+
+## Task -2 : (Venkatesh Ponduri)
 
 To design Youtube search using angularjs
 
