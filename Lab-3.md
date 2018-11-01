@@ -12,11 +12,11 @@
 
 ## Objective :  
 
-## Task -1 : (Murali krishna sai Chukka)
+## Task -1 : (Venkatesh Ponduri)
 
 To design bubble chart using D3js.
 
-## Task -2 : (Venkatesh Ponduri)
+## Task -2 : (Murali krishna sai Chukka)
 
 To design an Android application with login signup and social login.
 
@@ -55,6 +55,7 @@ https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/tree/master/Lab_3
 
 ## Wiki
 
+https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/wiki/Lab-3
 
 ## Screenshots :
 
