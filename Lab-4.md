@@ -1,9 +1,9 @@
 # Lab - 4: 
-# Design an Android application with the following features.
-# a. Service: Use at least two hardware features like location or Sensors or Media or Camera etc...
-# b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3)
-# c. Storage: Use either firebase or open SQLite or file storage
-# 4. Layout: Use at least one grid Layout
+## Design an Android application with the following features.
+### a. Service: Use at least two hardware features like location or Sensors or Media or Camera etc...
+### b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3).
+### c. Storage: Use either firebase or open SQLite or file storage.
+### 4. Layout: Use at least one grid Layout.
 
 **Name:** Murali Krishna Sai Chukka.
 
@@ -16,10 +16,14 @@
 ## Objective :  
 
 To design an Android application with the following features.
+
 a. Service: Use at least two hardware features like location or Sensors or Media or Camera etc...
-b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3)
-c. Storage: Use either firebase or open SQLite or file storage
-4. Layout: Use at least one grid Layout
+
+b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3).
+
+c. Storage: Use either firebase or open SQLite or file storage.
+
+4. Layout: Use at least one grid Layout.
 
 ## Approach : 
 
