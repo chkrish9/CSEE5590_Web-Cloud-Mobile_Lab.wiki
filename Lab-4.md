@@ -1,6 +1,9 @@
-# Lab - 3: 
-# Task 1: Design bubble chart using D3js.
-# Task 2: Design Android application with login signup and social login.
+# Lab - 4: 
+# Design an Android application with the following features.
+# a. Service: Use at least two hardware features like location or Sensors or Media or Camera etc...
+# b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3)
+# c. Storage: Use either firebase or open SQLite or file storage
+# 4. Layout: Use at least one grid Layout
 
 **Name:** Murali Krishna Sai Chukka.
 
@@ -12,31 +15,17 @@
 
 ## Objective :  
 
-## Task -1 : (Venkatesh Ponduri)
-
-To design bubble chart using D3js.
-
-## Task -2 : (Murali krishna sai Chukka)
-
-To design an Android application with login signup and social login.
+To design an Android application with the following features.
+a. Service: Use at least two hardware features like location or Sensors or Media or Camera etc...
+b. API: Use any of the Machine Learning/ Social Media related API (Except the one used in ICP3)
+c. Storage: Use either firebase or open SQLite or file storage
+4. Layout: Use at least one grid Layout
 
 ## Approach : 
 
-## Task -1 :
-
-To design bubble chart we created node api to get the data and display them as bubble chart.
-
-## Task -2 :
-
-To design android app we used firebase as database and social login as facebook.
+Create a login and register page using firebase auth. Create a grid layout to arrange home page buttons. Create a camera application which will analyze the image display its score. Create a map layout to display current location and display location entered by the user.
 
 ## Modules List : 
-
-## Task -1 :
-
-1. Home page
-
-## Task -2 :
 
 1. Login.
 
@@ -44,44 +33,44 @@ To design android app we used firebase as database and social login as facebook.
 
 3. Home.
 
- 
+4. Camera.
+
+5. Maps.
+
 ## Demo : 
 
-https://youtu.be/xDCTL3nVa5M
+https://youtu.be/rxZF8SIWpeY
 
 ## Source code : 
 
-https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/tree/master/Lab_3
+https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/tree/master/Lab_4/code
 
 ## Wiki
 
-https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/wiki/Lab-3
+https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/wiki/Lab-4
 
 ## Screenshots :
 
-### Task 1 : 
+**1. Login** 
 
-**1. Homepage** 
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_4/documentation/1.login.jpeg "")
 
-![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_3/documentation/Task1.PNG "")
+**2. Register** 
 
-### Task 2 :
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_4/documentation/2.Register.jpeg "")
 
-**1. Login page** 
+**3. Home** 
 
-![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_3/documentation/Screen1.jpeg "") 
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_4/documentation/3.Home.jpeg "")
 
-**2. Facebook** 
+**4. Camera** 
 
-![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_3/documentation/Screen2.jpeg "") 
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_4/documentation/4.Camera.jpeg "")
 
-**3. Register** 
+**5. Maps** 
 
-![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_3/documentation/Screen3.jpeg "") 
+![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_4/documentation/5.Maps.jpeg "")
 
-**4. HomePage** 
-
-![alt text](https://github.com/chkrish9/CSEE5590_Web-Cloud-Mobile_Lab/blob/master/Lab_3/documentation/Screen4.jpeg "") 
 
  ***
 
